@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Sweet Mavka Script', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 25px;
+    -webkit-font-smoothing: antialiased;
+    background: #e4eff4;
+}
+
+.great-vibes-regular {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+header{
+    height: 50px;
+    position: fixed;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    z-index: 100;
+}
+
+.button_logo{
+    left: 5px;
+    position: fixed;
+    top: 1px;
+    transition-property: border-style, top, left;
+    /* height: 42px; */
+    transition-duration: 500ms;
+    background-color: rgba(255, 255, 255, 0); 
+}
+
+.main{
+    display: flex;
+    position: relative;
+}
+
+.header_button{
+    top: 30%;
+    width: 100%;
+    /* height: 40%; */
+    display: flex;
+    position: absolute;
+    align-content: flex-start;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    
+}
+
+h1{
+    /* text-align: center;
+    position: absolute; */
+    display: flex;
+    /* left: 0; */
+    line-height: 200px;
+    margin-top: -100px;
+    position: absolute;
+    text-align: center;
+    top: 15%;
+    font-size: 64px;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+#background{
+    z-index: -100;
+    width: 150.45%;
+    height: 110%;
+}
+
+
+#logo{
+    
+    width:42px;
+    height:100%;
+    border:0;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+
+/*стиль для музея*/
+.fullcard{
+    top: 30%;
+    position: absolute;
+    z-index: 90;
+}
+
+.card-image-1{
+    position: relative;
+}
+
+
+.full-card-image .image {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+}
+
+.full-card-content {
+    overflow: hidden;
+    padding: 25px 65px 25px 375px;
+    box-sizing: border-box;
+}
+
+h3 {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+
+.full-card-content h3 {
+    margin: 0;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+    font-weight: 500;
+    font-size: 20px;
+    text-align: left;
+    transition: all 0.3s;
+}
+
+.full-card-content h3 a {
+    color: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.full-card-table {
+    display: flex;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+}
+
+
+.table-item {
+    min-width: 20%;
+    padding-left: 10px;
+    flex: auto;
+    box-sizing: border-box;
+}
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+.full-card-head {
+    font-weight: 700;
+    font-size: 12px;
+    color: #1D8DD5;
+    line-height: 16px;
+    text-transform: uppercase;
+}
+.full-card-head {
+    margin: 0 0 6px;
+}
+
+
+.full-card-title {
+    font-size: 12px;
+    color: #4D6170;
+    line-height: 16px;
+}
+
+
+.table-item {
+    min-width: 20%;
+    padding-left: 10px;
+    flex: auto;
+    box-sizing: border-box;
+}
+
+
+.full-card-text {
+    margin-top: 15px;
+}
+
+.full-card-button {
+    display: inline-block;
+    height: 40px;
+    margin-top: 25px;
+    padding: 0 20px;
+    background: #1D8DD5;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+

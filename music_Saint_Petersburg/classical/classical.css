@@ -1,0 +1,1174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Neucha Regular';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Neucha-Regular'),
+        url(Neucha-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'GreatVibes Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: local('GreatVibes-Regular'),
+        url(GreatVibes-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Comic Sans MS';
+    font-style: normal;
+    font-weight: 400;
+    src: local('ComicSansMS'),
+        url(ComicSansMS.ttf) format('truetype');
+}
+  
+@font-face {
+    font-family: 'Impact';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Impact'),
+        url(Impact.ttf) format('truetype');
+}
+body{
+    font-size: 16px;
+    line-height: normal;
+    -webkit-font-smoothing: antialiased;
+    /* background: #e4eff4; */
+    background: #efdcaa;
+}
+header{
+    height: 50px;
+    position: fixed;
+    background: linear-gradient(91deg, #efdcaa, #ffe398);
+    width: 100%;
+    z-index: 100;
+}
+
+.button_logo{
+    left: 5px;
+    position: fixed;
+    top: -2px;
+    transition-property: border-style, top, left;
+    /* height: 42px; */
+    transition-duration: 500ms;
+    background-color: rgba(255, 255, 255, 0); 
+}
+
+.main{
+    font-family: 'Neucha Regular';
+    right: 0px;
+    left: 0px;
+    bottom: 0px;
+    top: 15%;
+    /* gap: 60px; */
+    display: flex;
+    position: absolute;
+    align-content: center;
+    flex-wrap: nowrap;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.header_button{
+    top: 30%;
+    width: 100%;
+    /* height: 40%; */
+    display: flex;
+    position: absolute;
+    align-content: flex-start;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    
+}
+
+h1{
+    font-family: 'GreatVibes Regular';
+    display: flex;
+    /* left: 0; */
+    line-height: 200px;
+    margin-top: -58px;
+    position: relative;
+    text-align: center;
+    /* top: 15%; */
+    font-size: 64px;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+p {
+    font-family: 'GreatVibes Regular';
+    font-size: 2.8vw;
+}
+
+#background{
+    left: 19%;
+    top: -6%;
+    position: absolute;
+    z-index: -100;
+    height: 27%;
+    width: 30%;
+}
+
+
+#logo{
+    
+    width:52px;
+    height:100%;
+    border:0;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+
+/*стиль для музея*/
+.fullcard{
+    font-size: 2vw;
+    display: flex;
+    /* top: 30%; */
+    position: relative;
+    z-index: 90;
+    flex-direction: row;
+    lex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card-image-1{
+    position: relative;
+}
+
+.card-image{
+    border-radius: 100px;
+    margin: 0 0 0 10px;
+    height: 365.413px;
+    width: 365.413px;
+}
+
+
+
+.full-card-content {
+    /* background-color: #ffffff3b; */
+    position: relative;
+    /* left: 20%; */
+    /* margin: 0px 100px 0px 0px; */
+    overflow: hidden;
+    padding: 0px 100px 25px 25px;
+    box-sizing: border-box;
+    width: 100%;
+    /* border-radius: 10px;*/
+}
+
+h3 {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+
+.full-card-content h3 {
+    margin: 0;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+    font-weight: 500;
+    text-align: left;
+    transition: all 0.3s;
+}
+
+.full-card-content h3 a {
+    color: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+.full-card-table {
+    display: flex;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+}
+
+.table-item {
+    min-width: 20%;
+    padding-left: 10px;
+    flex: auto;
+    box-sizing: border-box;
+}
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+.full-card-head {
+    font-family: 'Comic Sans MS';
+    font-weight: 700;
+    font-size: 12px;
+    color: #1D8DD5;
+    line-height: 16px;
+    text-transform: uppercase;
+}
+.full-card-head {
+    margin: 0 0 6px;
+}
+
+.full-card-title {
+    font-size: 12px;
+    color: #4D6170;
+    line-height: 16px;
+    font-family: 'Impact';
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+
+.table-item {
+    min-width: 20%;
+    padding-left: 10px;
+    flex: auto;
+    box-sizing: border-box;
+}
+
+
+.full-card-text {
+    color: darkgreen;
+    text-align: justify;
+    margin-top: 15px;
+}
+
+.full-card-button {
+    border-radius: 10px;
+    display: inline-block;
+    height: 40px;
+    margin-top: 25px;
+    padding: 0 20px;
+    background: #1D8DD5;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: system-ui;
+}
+
+#main_display_flex{
+    right: 0px;
+    top: 0px;
+    left: 0px;
+    bottom: 0px;
+    /* border-top-width: 200px; */
+    gap: 40px;
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    /* align-content: center; */
+    flex-direction: column;
+}
+
+.full-card-text {
+    margin-top: 15px;
+}
+
+.full-card-button {
+    border-radius: 10px;
+    display: inline-block;
+    height: 40px;
+    margin-top: 25px;
+    padding: 0 20px;
+    background: #1D8DD5;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+#main_display_flex{
+    right: 0px;
+    top: 0px;
+    left: 0px;
+    bottom: 0px;
+    /* border-top-width: 200px; */
+    gap: 40px;
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    /* align-content: center; */
+    flex-direction: column;
+}
+
+
+.jazz_person{
+    margin-top: 35vh;
+    position: absolute;
+    width: 21%;
+}
+
+.center_person {
+    margin-top: 35vh;
+    width: 39.1%;
+    left: 30.5%;
+}
+
+.center_notes{
+    margin-top: 0;
+    width: 6.1%;
+    left: 49%;
+    margin-bottom: 0vh;
+}
+
+
+@media all and (min-width: 3700px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 2vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+    }
+
+    .card-image {
+        border-radius: 25%;
+        height: 50vh;
+        width: 50vh;
+        margin: 0 0% 0 6%;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 100px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 2.5vw;
+    }
+
+    .full-card-title {
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 55px;
+        padding: 36px;
+        font-size: 1.8vh;
+        font-weight: 500;
+        line-height: 40px;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.65vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+
+
+@media all and (min-width: 2800px) and (max-width: 3700px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 2vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+    }
+
+    .card-image {
+        margin: 0 0% 0 6%;
+        border-radius: 25%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 60px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 2vw;
+    }
+
+    .full-card-title {
+        font-size: 1.45vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1.1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 2%;
+        padding: 24px 20px;
+        font-size: 1.4vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.45vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+
+
+@media all and (min-width: 1920px) and (max-width: 2800px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 2vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 1.5vw;
+    }
+
+    .card-image {
+        margin: 0 0% 0 5%;
+        height: 43vh;
+        width: 43vh;
+    }
+    
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 40px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 1.5vw;
+    }
+
+    .full-card-title {
+        font-size: 1.45vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1.5vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 13px;
+        font-size: 1.4vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.45vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+
+
+@media all and (min-width: 1600px) and (max-width: 1920px) {
+    
+    header{
+        height: 5vh;
+        position: fixed;
+        width: 100%;
+        z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 2vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+    }
+    
+    .card-image {
+        height: 35vh;
+        width: 35vh;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 20px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+    
+    .full-card-content h3 {
+        font-size: 2vw;
+    }
+    
+    .full-card-title {
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+    
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 10px;
+        font-size: 1.2vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+    
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+@media all and (min-width: 768px) and (max-width: 1200px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 2.8vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2vh;
+    }
+
+    .card-image {
+        border-radius: 20%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 20px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 3vw;
+    }
+
+    .full-card-title {
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 10px;
+        font-size: 1.2vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+
+    .center_person {
+        margin-top: 21vh;
+    }
+
+    
+    .jazz_person {
+        margin-top: 23vh;
+    }
+    .center_notes {
+        margin-top: 0;
+        width: 6.1%;
+        left: 49%;
+        margin-bottom: 0vh;
+    }
+}
+
+@media all and (min-width: 425px) and (max-width: 765px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    font-size: 7vh;
+    width: 100%;
+    }
+
+    #background {
+        display: none;
+    }
+
+    p{
+        word-spacing: 6px;
+        margin: 0px 10vw 0 10vw;
+        text-align-last: justify;
+        font-size: 3.8vh;
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 3vh;
+        display: flex;
+        /* top: 30%; */
+        position: relative;
+        z-index: 90;
+        flex-direction: column;
+        lex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .card-image {
+        border-radius: 20%;
+        height: 45vh;
+        width: 45vh;
+    }
+
+    .full-card-content {
+        text-align: center;
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 30px 25px 30px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        text-align: center;
+        font-size: 4vh;
+    }
+
+    .full-card-title {
+        text-align: left;
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .full-card-table {
+        gap: 20px;
+    }
+
+
+    .metro {
+        display: none;
+    }
+
+    .full-card-text {
+        text-align: justify;
+    }
+    
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 15px 36px;
+        font-size: 1.5vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+        text-align: justify;
+    }
+
+    .center_person {
+        margin-top: 9vh;
+    }
+
+    
+    .jazz_person {
+        margin-top: 9vh;
+    }
+    .center_notes {
+        margin-top: 0;
+        width: 6.1%;
+        left: 49%;
+        margin-bottom: 0vh;
+    }
+} 
+
+@media all and (min-width: 375px) and (max-width: 425px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    font-size: 7vh;
+    width: 100%;
+    }
+
+    #background {
+        display: none;
+    }
+
+    p{
+        word-spacing: 6px;
+        margin: 0px 10vw 0 10vw;
+        text-align-last: justify;
+        font-size: 3.8vh;
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 3vh;
+        display: flex;
+        /* top: 30%; */
+        position: relative;
+        z-index: 90;
+        flex-direction: column;
+        lex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .card-image {
+        margin: 0;
+        border-radius: 20%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        text-align: center;
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 5px 25px 5px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        text-align: center;
+        font-size: 4vh;
+    }
+
+    .full-card-table {
+        gap: 20px;
+    }
+
+    .full-card-title {
+        text-align: left;
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        display: none;
+    }
+
+    .full-card-text {
+        text-align: justify;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 15px 36px;
+        font-size: 1.5vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+        text-align: justify;
+    }
+
+    .center_person {
+        margin-top: 8vh;
+    }
+
+    
+    .jazz_person {
+        margin-top: 8vh;
+    }
+    .center_notes {
+        margin-top: 0;
+        width: 6.1%;
+        left: 49%;
+        margin-bottom: 0vh;
+    }
+} 
+
+
+@media all and (min-width: 320px) and (max-width: 375px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    font-size: 5vh;
+    width: 100%;
+    }
+
+    #background {
+        display: none;
+    }
+
+    p{
+        word-spacing: 6px;
+        margin: 0px 10vw 0 10vw;
+        text-align-last: justify;
+        font-size: 3.5vh;
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2.7vh;
+        display: flex;
+        /* top: 30%; */
+        position: relative;
+        z-index: 90;
+        flex-direction: column;
+        lex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .card-image {
+        margin: 0;
+        border-radius: 20%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        text-align: center;
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 10px 25px 10px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        text-align: center;
+        font-size: 4vh;
+    }
+
+    .full-card-table {
+        display: flex;
+        gap: 20px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .full-card-title {
+        text-align: left;
+        font-size: 1.2vh;
+        line-height: normal;
+    }
+
+    .metro {
+        display: none;
+    }
+
+    .full-card-text {
+        text-align: justify;
+    }
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 10px 20px;
+        font-size: 1.2vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+        text-align: justify;
+    }
+
+    .center_person {
+        margin-top: 7vh;
+    }
+
+    
+    .jazz_person {
+        margin-top: 7vh;
+    }
+    .center_notes {
+        margin-top: 0;
+        width: 6.1%;
+        left: 49%;
+        margin-bottom: 0vh;
+    }
+}

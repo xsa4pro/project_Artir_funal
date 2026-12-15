@@ -1,0 +1,1261 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Painter Cyr';
+    font-style: normal;
+    font-weight: normal;
+    src: local('PainterCyr'),
+        url(PainterCyr.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Hand Writing';
+    font-style: normal;
+    font-weight: normal;
+    src: local('HandWriting'),
+        url(HandWriting_1.otf) format('opentype');
+}
+
+@font-face {
+    font-family: 'Comic Sans MS';
+    font-style: normal;
+    font-weight: 400;
+    src: local('ComicSansMS'),
+        url(ComicSansMS.ttf) format('truetype');
+}
+
+  
+body{
+    font-size: 16px;
+    line-height: normal;
+    -webkit-font-smoothing: antialiased;
+    height: 1520px;
+    background: #251c27;
+    color: #251c27;
+    font-family: Arial, sans-serif;
+      
+}
+header{
+    height: 50px;
+    position: fixed;
+    background: linear-gradient(87deg, #362939, #362939);
+    width: 100%;
+    z-index: 100;
+}
+
+.metro{
+    border-radius: 5px;
+    width: 10px;
+    height: 10px;
+    background-color: blue;
+}
+.metro_main{
+    position: relative;
+    left: -4px;
+    gap: 5px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.button_logo{
+    left: 5px;
+    position: fixed;
+    top: 1px;
+    transition-property: border-style, top, left;
+    /* height: 42px; */
+    transition-duration: 500ms;
+    background-color: rgba(255, 255, 255, 0); 
+}
+
+.main{
+    right: 0px;
+    left: 0px;
+    bottom: 0px;
+    top: 15%;
+    /* gap: 60px; */
+    display: flex;
+    position: absolute;
+    align-content: center;
+    flex-wrap: nowrap;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.header_button{
+    top: 30%;
+    width: 100%;
+    /* height: 40%; */
+    display: flex;
+    position: absolute;
+    align-content: flex-start;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    
+}
+
+h1{
+    font-family: 'Painter Cyr';
+    color: #e7b374;
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px; */
+    margin: -7vh 0 2vh 0;
+    position: relative;
+    text-align: center;
+    /* top: 15%; */
+    font-size: 64px;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+p{
+    font-family: 'Painter Cyr';
+    font-size: 2vw;  
+}
+
+#background{
+    z-index: -100;
+    width: 150.45%;
+    height: 210%;
+}
+
+
+#logo{
+    
+    width:42px;
+    height:100%;
+    border:0;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+
+/*стиль для музея*/
+.fullcard{
+    display: flex;
+    /* top: 30%; */
+    position: relative;
+    z-index: 90;
+    flex-direction: row;
+    lex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card-image-1{
+    position: relative;
+}
+
+.card-image{
+    border-radius: 100px;
+    margin: 0 0 0 10px;
+    height: 365.413px;
+    width: 365.413px;
+}
+
+
+.full-card-content {
+    /* background-color: #ffffff3b; */
+    position: relative;
+    /* left: 20%; */
+    /* margin: 0px 100px 0px 0px; */
+    overflow: hidden;
+    padding: 0px 100px 25px 25px;
+    box-sizing: border-box;
+    width: 100%;
+    /* border-radius: 10px;*/
+}
+
+h3 {
+    display: block;
+    font-size: 1.17em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+
+.full-card-content h3 {
+    font-family: 'Painter Cyr';
+    margin: 0;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+    font-weight: 500;
+    font-size: 20px;
+    text-align: left;
+    transition: all 0.3s;
+}
+
+.full-card-content h3 a {
+    color: inherit;
+}
+
+a {
+    color: brown;
+    text-decoration: none;
+}
+
+
+.full-card-table {
+    display: flex;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+}
+
+
+.table-item {
+    min-width: 20%;
+    padding-left: 10px;
+    flex: auto;
+    box-sizing: border-box;
+}
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+.full-card-head {
+    font-family: 'Comic Sans MS';
+    font-weight: 700;
+    font-size: 12px;
+    color: #9f0404;
+    line-height: 16px;
+    text-transform: uppercase;
+}
+.full-card-head {
+    margin: 0 0 6px;
+}
+
+.full-card-title {
+    font-size: 12px;
+    color: #4D6170;
+    line-height: 16px;
+}
+
+
+.table-item {
+    min-width: 20%;
+    padding-left: 10px;
+    flex: auto;
+    box-sizing: border-box;
+}
+
+
+.full-card-text {
+    text-align: justify;
+    margin-top: 15px;
+}
+
+.full-card-button {
+    border-radius: 10px;
+    display: inline-block;
+    height: 40px;
+    margin-top: 25px;
+    padding: 0 20px;
+    background: #800909;
+    color: #e7b374;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+#main_display_flex{
+    font-family: 'Painter Cyr';
+    color: #ffffff;
+    right: 0px;
+    /* top: 60%; */
+    left: 0px;
+    bottom: 0px;
+    /* border-top-width: 200px; */
+    gap: 40px;
+    position: relative;
+    display: flex;
+    flex-wrap: nowrap;
+    /* align-content: center; */
+    flex-direction: column;
+}
+
+
+/*фон*/
+
+@keyframes burn {
+    0%, 100% { border-radius: 2% 80% 110% 80%; width: 20vmin; }
+    10% { border-radius: 2% 80% 110% 80%; }
+    20% { border-radius: 2% 80% 110% 80%; width: 21vmin; }
+    30%, 90% { border-radius: 2% 80% 110% 80%; }
+    40% { border-radius: 2% 80% 110% 80%; width: 22vmin; }
+    50% { border-radius: 2% 80% 110% 80%; }
+    60% { border-radius: 2% 80% 110% 80%; }
+    70% { border-radius: 2% 80% 110% 80%; width: 21vmin}
+    80% { border-radius: 2% 80% 110% 80%; }
+  }
+
+  @keyframes burn_main {
+    0%, 100% { border-radius: 2% 80% 110% 80%; width: 25vmin; }
+    10% { border-radius: 2% 80% 110% 80%; }
+    20% { border-radius: 2% 80% 110% 80%; width: 26vmin; }
+    30%, 90% { border-radius: 2% 80% 110% 80%; }
+    40% { border-radius: 2% 80% 110% 80%; width: 27vmin; }
+    50% { border-radius: 2% 80% 110% 80%; }
+    60% { border-radius: 2% 80% 110% 80%; }
+    70% { border-radius: 2% 80% 110% 80%; width: 26vmin}
+    80% { border-radius: 2% 80% 110% 80%; }
+  }
+  
+  /* see comment below */
+  #animation:checked ~ .match {
+    animation: burn 4s infinite;
+    width: 50vmin;
+  }
+  
+  .match {
+    animation: burn 4s infinite;
+    width: 10vmin;
+    aspect-ratio: 1;
+    background: radial-gradient(100% 100% at 90% 90%, #251c27, #251c2733 20%, #251c2700 50%), radial-gradient(farthest-side at 110% 120%, #251c27, #631, #cb6c3b88, #0000), radial-gradient(at 100% 100%, #fc08, #cb6c3b, #eebd7600 60%), linear-gradient(135deg, #fff0 20%, #ff0);
+    background-color: #ffe;
+    border-radius: 2% 80% 110% 80%;
+    box-shadow: inset 2vmin 2vmin 2vmin -1.5vmin #f808, inset -1vmin -1vmin 5vmin -3vmin #00f7, inset 0vmin -1vmin 5vmin -3vmin #00f8, inset -1vmin -1vmin 2vmin -2vmin #251c27, inset -1vmin -1vmin 3vmin -1vmin #251c27, inset -1vmin -1vmin 2vmin #fc08, -0.5vmin -0.5vmin 1vmin #ff08, -1vmin -1vmin 2vmin #ce8c47, -2vmin -2vmin 10vmin 1vmin #251c27, -6vmin -6vmin 35vmin 3vmin #fa06;
+    /* filter: blur(0.1vmin); */
+    transform: rotate(99deg);
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -15vmin) rotate(45deg);
+  }
+  
+  .match_main{
+    animation: burn_main 4s infinite;
+    width: 25vmin;
+    aspect-ratio: 1;
+    background: radial-gradient(100% 100% at 90% 90%, #251c27, #251c2733 20%, #251c2700 50%), radial-gradient(farthest-side at 110% 120%, #251c27, #631, #cb6c3b88, #0000), radial-gradient(at 100% 100%, #fc08, #cb6c3b, #eebd7600 60%), linear-gradient(135deg, #fff0 20%, #ff0);
+    background-color: #ffe;
+    border-radius: 2% 80% 110% 80%;
+    box-shadow: inset 2vmin 2vmin 2vmin -1.5vmin #f808, inset -1vmin -1vmin 5vmin -3vmin #00f7, inset 0vmin -1vmin 5vmin -3vmin #00f8, inset -1vmin -1vmin 2vmin -2vmin #251c27, inset -1vmin -1vmin 3vmin -1vmin #251c27, inset -1vmin -1vmin 2vmin #fc08, -0.5vmin -0.5vmin 1vmin #ff08, -1vmin -1vmin 2vmin #ce8c47, -2vmin -2vmin 10vmin 1vmin #251c27, -6vmin -6vmin 35vmin 3vmin #fa06;
+    /* filter: blur(0.1vmin); */
+    transform: rotate(99deg);
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -15vmin) rotate(45deg);
+  }
+  .match::after {
+    /* content: ""; */
+    display: block;
+    width: 6vmin;
+    height: 5vmin;
+    background: 
+      linear-gradient(45deg, #f002, #fff0),
+      linear-gradient(to right, #d68356, #e5653e 3%, #d0363b 20%, #251c27);
+    top: 24vmin;
+    left: 24vmin;
+    border-radius: 100% / 120% 80% 80% 120%;
+    position: absolute;
+    transform: translate(-50%, -50%) rotate(45deg);
+    box-shadow: 0 0 5vmin 3vmin #251c27aa, inset -1vmin 0 1.5vmin #251c27;
+  }
+  
+  .match::before {
+    /* content: ""; */
+    display: block;
+    width: 20vmin;
+    height: 3vmin;
+    background: linear-gradient(to right, #d605, #321, #251c27);
+    top: 32vmin;
+    left: 32vmin;
+    position: absolute;
+    transform: translate(-50%, -50%) rotate(45deg);
+    box-shadow: 0 0 5vmin 3vmin #251c27aa, inset -1vmin 0 1.5vmin #251c27aa
+  }
+
+
+
+
+
+.footer_buttons{
+    gap: 40px;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+}
+.buttons_text_footer{
+    font-size: 25px;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container {
+    display: flex; /* Создаем гибкую структуру */
+    flex-direction: column; /* Располагаем элементы вертикально */
+    min-height: 25vh; /* Минимальная высота равна высоте вьюпорта */
+}
+
+.footer {
+    margin-top: auto; /* Здесь вступает в действие магия Flexbox */
+}
+
+
+
+
+  
+@media all and (min-width: 3700px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 2vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2vw;
+    }
+
+    .card-image {
+        border-radius: 25%;
+        height: 50vh;
+        width: 50vh;
+        margin: 0 0% 0 6%;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 100px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 2vw;
+    }
+
+    .full-card-title {
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 55px;
+        padding: 36px;
+        font-size: 1.8vh;
+        font-weight: 500;
+        line-height: 40px;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.65vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+
+
+@media all and (min-width: 2800px) and (max-width: 3700px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 1.5vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 1.5vw;
+    }
+
+    .card-image {
+        margin: 0 0% 0 6%;
+        border-radius: 25%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 60px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 2vw;
+    }
+
+    .full-card-title {
+        font-size: 1.45vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1.1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 2%;
+        padding: 24px 20px;
+        font-size: 1.4vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.45vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+
+
+@media all and (min-width: 1920px) and (max-width: 2800px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 1.5vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 1.5vw;
+    }
+
+    .card-image {
+        margin: 0 0% 0 5%;
+        height: 43vh;
+        width: 43vh;
+    }
+    
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 40px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 2vw;
+    }
+
+    .full-card-title {
+        font-size: 1.45vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1.5vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 13px;
+        font-size: 1.4vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.45vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+
+
+@media all and (min-width: 1600px) and (max-width: 1920px) {
+    
+    header{
+        height: 5vh;
+        position: fixed;
+        width: 100%;
+        z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+}
+
+    p{
+        font-size: 2vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2vh;
+    }
+    
+    .card-image {
+        height: 35vh;
+        width: 35vh;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 20px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+    
+    .full-card-content h3 {
+        font-size: 3vw;
+    }
+    
+    .full-card-title {
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+    
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 10px;
+        font-size: 1.2vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+    
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+@media all and (min-width: 768px) and (max-width: 1200px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; */
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 1.8vw;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2vh;
+    }
+
+    .card-image {
+        border-radius: 20%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 20px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 2vw;
+    }
+
+    .full-card-title {
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 10px;
+        font-size: 1.2vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}
+
+@media all and (min-width: 425px) and (max-width: 765px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    font-size: 7vh;
+    width: 100%;
+    }
+
+    p{
+        word-spacing: 6px;
+        margin: 0px 10vw 0 10vw;
+        text-align-last: justify;
+        font-size: 1.8vh;
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2vh;
+        display: flex;
+        /* top: 30%; */
+        position: relative;
+        z-index: 90;
+        flex-direction: column;
+        lex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .card-image {
+        border-radius: 20%;
+        height: 45vh;
+        width: 45vh;
+    }
+
+    .full-card-content {
+        text-align: center;
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 30px 25px 30px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        text-align: center;
+        font-size: 4vh;
+    }
+
+    .full-card-title {
+        text-align: left;
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .full-card-table {
+        gap: 20px;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .metro {
+        display: none;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 15px 36px;
+        font-size: 1.5vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+        text-align: justify;
+    }
+} 
+
+@media all and (min-width: 375px) and (max-width: 425px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    font-size: 7vh;
+    width: 100%;
+    }
+
+    p{
+        word-spacing: 6px;
+        margin: 0px 10vw 0 10vw;
+        text-align-last: justify;
+        font-size: 1.8vh;
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2vh;
+        display: flex;
+        /* top: 30%; */
+        position: relative;
+        z-index: 90;
+        flex-direction: column;
+        lex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .card-image {
+        margin: 0;
+        border-radius: 20%;
+        height: 45vh;
+        width: 45vh;
+    }
+
+    .full-card-content {
+        text-align: center;
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 5px 25px 5px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        text-align: center;
+        font-size: 4vh;
+    }
+
+    .full-card-title {
+        text-align: left;
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .full-card-table {
+        gap: 20px;
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+
+    .metro {
+        display: none;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 15px 36px;
+        font-size: 1.5vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+        text-align: justify;
+    }
+} 
+
+
+@media all and (min-width: 320px) and (max-width: 375px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    font-size: 5vh;
+    width: 100%;
+    }
+
+    p{
+        word-spacing: 6px;
+        margin: 0px 10vw 0 10vw;
+        text-align-last: justify;
+        font-size: 1.5vh;
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 1.7vh;
+        display: flex;
+        /* top: 30%; */
+        position: relative;
+        z-index: 90;
+        flex-direction: column;
+        lex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+
+    .card-image {
+        margin: 0;
+        border-radius: 20%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        text-align: center;
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 10px 25px 10px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        text-align: center;
+        font-size: 4vh;
+    }
+
+    .full-card-table {
+        gap: 20px;
+        display: flex;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid rgba(151, 151, 151, 0.51);
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .full-card-title {
+        text-align: left;
+        font-size: 1.2vh;
+        line-height: normal;
+    }
+
+    .metro {
+        display: none;
+    }
+
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 10px 20px;
+        font-size: 1.2vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+        text-align: justify;
+    }
+}
+/* @media all and (min-width: 768px) and (max-width: 1024px) {
+
+    header{
+    height: 5vh;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    }
+
+    #logo {
+        width: 5vh;
+        height: 100%;
+        border: 0;
+        background-color: rgba(255, 255, 255, 0);
+    }
+    
+    h1{
+    display: flex;
+    /* left: 0; */
+    /* line-height: 200px;
+    margin-top: -100px;
+    top: -4%; 
+    font-size: 9vh;
+    width: 100%;
+    }
+
+    p{
+        font-size: 1.8vh;  
+    }
+
+    .fullcard {
+        line-height: normal;
+        font-size: 2vh;
+    }
+
+    .card-image {
+        border-radius: 20%;
+        height: 40vh;
+        width: 40vh;
+    }
+
+    .full-card-content {
+        line-height: normal;
+        position: relative;
+        overflow: hidden;
+        padding: 0px 100px 25px 20px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .full-card-content h3 {
+        font-size: 2vh;
+    }
+
+    .full-card-title {
+        font-size: 1.5vh;
+        line-height: normal;
+    }
+
+    .metro {
+        border-radius: 100%;
+        width: 0.5vw;
+        height: 0.5vw;
+    }
+
+    .full-card-button {
+        text-align: center;
+        border-radius: 1vh;
+        display: inline-block;
+        height: auto;
+        margin-top: 25px;
+        padding: 10px;
+        font-size: 1.2vh;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    .full-card-head {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 1.5vh;
+        line-height: normal;
+        text-transform: uppercase;
+    }
+}  */
+
+/* 1200, 992, 768, 576 и 376 */
