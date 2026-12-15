@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index_dark-theme.css" id="theme-link">
+    <link rel="shortcut icon" href="img\bird_2.png">
+    <title>музыка</title>
+</head>
+<body>
+    <header>
+        <div class="header_button">
+        <a href="index.html" target="_top" class="button_logo"> <img id="logo" src="img\bird_2.png" alt="логотип"> </a>
+        </div>
+    </header>
+    <div class="main" id="light-theme">
+    <main>
+        
+        <h1>
+            Добро пожаловать!
+        </h1>
+        
+        <!-- <img id="background" src="..\..\project_Artir\img\vivid-blurred-colorful-background1.jpg" alt="фон">     -->
+        <dialog id="dialog">
+            Санкт-Петербург - это город, который связан с музыкой не только  в историческом и культурном плане, но и в повседневной жизни его жителей. Именно здесь на протяжении веков рождались и  развивались талантливые композиторы, музыканты и певцы, создавая уникальную музыкальную атмосферу. Связь города с музыкой проявляется во всем, начиная с многочисленных концертных залов, операх, музыкальных школ, университетов  и заканчивая уличными музыкантами, которых можно встретить на каждом углу.
+            <button class="close">Закрыть</button>
+        </dialog>
+        <button class="show">!</button>
+
+        <label class="toggle-switch">
+            <input type="checkbox" />
+            <span class="slider" id="themeToggle"></span>
+        </label>
+        
+        <div class="iknow">
+            <div class="buttons_div">
+                <a href="music_Saint_Petersburg\music_Saint_Petersburg.html"><button class="buttons SP" type="button"> <img class="buttons_img" src="img\button_SP_img.png" alt="кнопка музыки в Питере" title="музыка в СПБ"> </button></a>
+                <a href="history_music\history_music.html"><button class="buttons history" type="button"> <img class="buttons_img" src="img\button_history_img1.png" alt="кнопка истории музыки" title="история музыки"> </button></a>
+            </div>
+            
+            <footer class="footer">
+                <img src="img\SP.png" alt="sp" class="sp">
+                <img src="img\SP.png" alt="sp" class="sp" style="transform: scale(-1,1); left: 70%; position: absolute;">
+                <img src="img\SP1.png" alt="sp" class="sp" style="left: 35%;">
+            </footer>  
+        </div>
+
+        <script>
+            const dialogElem = document.getElementById("dialog");
+            const showBtn = document.querySelector(".show");
+            const closeBtn = document.querySelector(".close");
+            showBtn.addEventListener("click", () => {
+            dialogElem.showModal();
+            });
+
+            closeBtn.addEventListener("click", () => {
+            dialogElem.close();
+            });
+            
+            // Выбираем кнопку
+            const btn = document.querySelector(".slider");
+            // Выбираем таблицу стилей
+            const theme = document.querySelector("#theme-link");
+            // Отслеживаем щелчок по кнопке
+            document.getElementById('themeToggle').addEventListener('click', function() {
+            // Если текущий адрес содержит "light-theme.css"
+            if (theme.getAttribute("href") == "index_light-theme.css") {
+                // …то переключаемся на "dark-theme.css"
+                theme.href = "index_dark-theme.css";
+                // В противном случае… 
+            } else {
+                // …переключаемся на "light-theme.css"
+                theme.href = "index_light-theme.css";
+            }
+            });
+        </script>
+    </main>
+    </div>
+</body>
+</html>
