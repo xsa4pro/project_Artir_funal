@@ -75,8 +75,8 @@ display: flex;
 position: relative;
 text-align: center;
 /* top: 15%; */
-font-size: 64px;
-width: 100%;
+font-size: 6vh;
+/* width: 100%; */
 flex-direction: row;
 justify-content: center;
 flex-wrap: nowrap;
