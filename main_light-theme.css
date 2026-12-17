@@ -1,520 +1,422 @@
 *{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 @font-face {
-  font-family: 'Comic Sans MS';
-  font-style: normal;
-  font-weight: 400;
-  src: local('ComicSansMS'),
-       url('ComicSansMS.ttf') format('truetype');
+    font-family: 'Comic Sans MS';
+    font-style: normal;
+    font-weight: 400;
+    src: local('ComicSansMS'),
+         url('ComicSansMS.ttf') format('truetype');
 }
 
 body{
-  height: 100vh;
-  overflow-x: hidden;
-  background-color: #c8c8c8;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: #c8c8c8;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
 }
 
 header{
-  height: 7%;
-  position: fixed;
-  background-color: rgb(255, 255, 255);
-  width: 100%;
-  z-index: 100;
-  background: linear-gradient(
-      rgb(5 2 9), rgba(255, 0, 0, 0) ),
-      linear-gradient(rgb(9 3 15), rgba(0, 255, 0, 0) ),
-      linear-gradient(rgb(85 46 77), rgba(0, 0, 255, 0) 70.71%);
-}
-
-.button_logo{
-  left: 5px;
-  position: fixed;
-  top: 1px;
-  transition-property: border-style, top, left;
-  transition-duration: 500ms;
-  background-color: rgba(255, 255, 255, 0);
-}
-
-.main{
-  gap: 30px;
-  height: 100%;
-  display: flex;
-  position: absolute;
-  width: 100%;
-  flex-wrap: nowrap;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+    height: 7vh;
+    min-height: 52px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        rgb(5 2 9), rgba(255, 0, 0, 0) ),
+        linear-gradient(rgb(9 3 15), rgba(0, 255, 0, 0) ),
+        linear-gradient(rgb(85 46 77), rgba(0, 0, 255, 0) 70.71%);
 }
 
 .header_button{
-  top: 30%;
-  width: 100%;
-  display: flex;
-  position: absolute;
-  align-content: flex-start;
-  justify-content: space-around;
-  align-items: flex-start;
-  flex-wrap: nowrap;
-  flex-direction: row;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
 }
 
-h1{
-  display: flex;
-  position: relative;
-  text-align: center;
-  font-size: clamp(32px, 4.5vw, 64px);
-  line-height: 1.15;
-  width: 100%;
-  padding: 0 15px;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  white-space: normal;
-  overflow-wrap: break-word;
-  word-break: break-word;
-}
-
-#background{
-  z-index: -100;
-  width: 100%;
-  height: 100%;
+.button_logo{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    background-color: transparent;
 }
 
 #logo{
-  width: 42px;
-  height: 100%;
-  border: 0;
-  background-color: rgba(255, 255, 255, 0);
+    height: 70%;
+    max-height: 42px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    border: 0;
+    background-color: transparent;
 }
 
-.buttons{
-  width: 200px;
-  height: 100px;
-  bottom: 10%;
-  left: 40%;
-  background-color: rgba(255, 255, 255, 0);
-  border-color: rgba(255, 255, 255, 0);
-  transition-property: width, height, transform, box-shadow, background-color;
-  transition-duration: 1000ms;
+.main{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.main > main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    color: #1a1a1a;
+    text-align: center;
+    font-size: clamp(32px, 4.5vw, 64px);
+    line-height: 1.15;
+    width: 100%;
+    padding: 0 15px;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+#background{
+    z-index: -100;
+    width: 100%;
+    height: 100%;
 }
 
 .buttons_div{
-  gap: 200px;
-  margin: 20vh 0 0 0;
-  display: flex;
-  position: relative;
-  z-index: 40;
-  justify-content: space-evenly;
-  flex-direction: row;
-  align-items: center;
-  align-content: flex-start;
-  flex-wrap: nowrap;
+    gap: 200px;
+    margin: 18vh 0 0 0;
+    display: flex;
+    position: relative;
+    z-index: 40;
+    justify-content: space-evenly;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.buttons_div a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.buttons{
+    width: 200px;
+    height: 100px;
+    background-color: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: width 1s, height 1s, transform 1s;
 }
 
 .buttons:hover,
 .buttons:active{
-  transform: translate(0, 0);
-  width: 300px;
-  height: 150px;
+    width: 300px;
+    height: 150px;
+    transform: scale(1.02);
 }
 
 .buttons_img{
-  vertical-align: middle;
-  display: block;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-  border-radius: 20px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 20px;
+    object-fit: cover;
 }
 
-/* Диалоговое окно */
+/* Диалог */
 dialog[open]{
-  padding: 20px;
-  font-family: 'Comic Sans MS';
-  background-color: #ffffff;
-  text-align: justify;
-  border-radius: 20px;
-  border-color: #8a2be200;
-  display: flex;
-  top: -24%;
-  width: 500px;
-  margin-inline: auto;
-  margin-block-start: 50vh;
-  opacity: 1;
-  transform: scaleY(1);
-  flex-wrap: wrap;
-  align-content: center;
-  justify-content: center;
+    padding: 20px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #ffffff;
+    color: #000;
+    text-align: justify;
+    border-radius: 20px;
+    border: none;
+    display: flex;
+    top: -24%;
+    width: 500px;
+    margin-inline: auto;
+    margin-block-start: 50vh;
+    opacity: 1;
+    transform: scaleY(1);
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
 }
 
 dialog{
-  padding: 20px;
-  font-family: 'Comic Sans MS';
-  background-color: #ffffff;
-  text-align: justify;
-  border-radius: 20px;
-  border-color: #8a2be200;
-  display: flex;
-  top: -24%;
-  width: 500px;
-  margin-inline: auto;
-  margin-block-start: 50vh;
-  opacity: 1;
-  transform: scaleY(0);
-  flex-wrap: wrap;
-  align-content: center;
-  justify-content: center;
-  transition:
-    opacity 0.7s ease-out,
-    transform 0.7s ease-out,
-    overlay 0.7s ease-out allow-discrete,
-    display 0.7s ease-out allow-discrete;
+    padding: 20px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #ffffff;
+    color: #000;
+    text-align: justify;
+    border-radius: 20px;
+    border: none;
+    display: flex;
+    top: -24%;
+    width: 500px;
+    margin-inline: auto;
+    margin-block-start: 50vh;
+    opacity: 1;
+    transform: scaleY(0);
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    transition:
+        opacity 0.7s ease-out,
+        transform 0.7s ease-out,
+        overlay 0.7s ease-out allow-discrete,
+        display 0.7s ease-out allow-discrete;
 }
 
 @starting-style{
-  dialog[open]{
-    opacity: 0;
-    transform: scaleY(0);
-  }
+    dialog[open]{
+        opacity: 0;
+        transform: scaleY(0);
+    }
 }
 
 dialog::backdrop{
-  background-color: rgb(0 0 0 / 0%);
-  transition:
-    display 0.7s allow-discrete,
-    overlay 0.7s allow-discrete,
-    background-color 0.7s;
+    background-color: rgb(0 0 0 / 0%);
+    transition:
+        display 0.7s allow-discrete,
+        overlay 0.7s allow-discrete,
+        background-color 0.7s;
 }
 
 dialog[open]::backdrop{
-  background-color: rgb(0 0 0 / 25%);
+    background-color: rgb(0 0 0 / 25%);
 }
 
 @starting-style{
-  dialog[open]::backdrop{
-    background-color: rgb(0 0 0 / 0%);
-  }
+    dialog[open]::backdrop{
+        background-color: rgb(0 0 0 / 0%);
+    }
 }
 
 .close{
-  font-family: 'Comic Sans MS';
-  padding: 0.4vw;
-  border-radius: 1vw;
-  margin-top: 1vw;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    padding: 0.4vw;
+    border-radius: 1vw;
+    margin-top: 1vw;
+    cursor: pointer;
 }
 
 /* Кнопка "!" */
 .show{
-  color: black;
-  border-color: aqua;
-  background: linear-gradient(rgb(5 2 9), rgba(255, 0, 0, 0)),
-              linear-gradient(rgb(9 3 15), rgba(0, 255, 0, 0)),
-              linear-gradient(rgb(85 46 77), rgba(0, 0, 255, 0) 70.71%);
-  font-size: 20px;
-  border-radius: 100%;
-  text-align: center;
-  left: 96.45%;
-  display: flex;
-  top: 93%;
-  width: 42px;
-  height: 42px;
-  position: fixed;
-  z-index: 100;
-  align-items: center;
-  flex-wrap: nowrap;
-  justify-content: center;
+    color: black;
+    border: 2px solid aqua;
+    background: linear-gradient(rgb(5 2 9), rgba(255, 0, 0, 0)),
+                linear-gradient(rgb(9 3 15), rgba(0, 255, 0, 0)),
+                linear-gradient(rgb(85 46 77), rgba(0, 0, 255, 0) 70.71%);
+    font-size: 20px;
+    border-radius: 100%;
+    text-align: center;
+    left: 96.45%;
+    display: flex;
+    top: 93%;
+    width: 42px;
+    height: 42px;
+    position: fixed;
+    z-index: 100;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
 }
 
 /* Переключатель темы */
 .toggle-switch{
-  left: 0.5%;
-  top: 94%;
-  position: fixed;
-  display: inline-block;
-  width: 3.5vw;
-  height: 1.6vw;
+    left: 0.5%;
+    top: 94%;
+    position: fixed;
+    display: inline-block;
+    width: 3.5vw;
+    min-width: 50px;
+    height: 1.6vw;
+    min-height: 24px;
+    z-index: 100;
 }
 
 .toggle-switch input{
-  opacity: 0;
-  width: 0;
-  height: 0;
+    opacity: 0;
+    width: 0;
+    height: 0;
 }
 
 .slider{
-  position: absolute;
-  cursor: pointer;
-  background-color: #ccc;
-  border-radius: 24px;
-  width: 100%;
-  height: 100%;
-  transition: background-color 0.3s;
+    position: absolute;
+    cursor: pointer;
+    background-color: #ccc;
+    border-radius: 24px;
+    width: 100%;
+    height: 100%;
+    transition: background-color 0.3s;
 }
 
 .slider::before{
-  content: "";
-  position: absolute;
-  height: 1.4vw;
-  width: 1.4vw;
-  left: 0.1vw;
-  bottom: 0.1vw;
-  background-color: rgb(255, 255, 255);
-  border-radius: 50%;
-  transition: transform 0.3s;
+    content: "";
+    position: absolute;
+    height: 1.4vw;
+    min-height: 20px;
+    width: 1.4vw;
+    min-width: 20px;
+    left: 0.1vw;
+    bottom: 0.1vw;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    transition: transform 0.3s;
 }
 
 .toggle-switch input:checked + .slider{
-  background-color: #000000;
+    background-color: #000000;
 }
 
 .toggle-switch input:checked + .slider::before{
-  transform: translateX(1.6vw);
+    transform: translateX(1.6vw);
 }
 
-.iknow{
-  gap: 30vh;
-  display: flex;
-  flex-wrap: nowrap;
-  flex-direction: column;
-  align-content: center;
-  justify-content: center;
-  align-items: center;
+.as{
+    gap: 30vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
 }
 
 .sp{
-  bottom: 1.5vh;
-  z-index: -90;
-  width: 30%;
-  position: absolute;
+    bottom: 1.5vh;
+    z-index: -90;
+    width: 30%;
+    position: absolute;
 }
 
 .footer{
-  position: absolute;
-  background-color: #17022e;
-  height: 2vh;
-  width: 100vw;
-  display: flex;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  justify-content: center;
-  bottom: 0;
-}
-
-@media all and (min-width: 3700px){
-  header{ height: 5vh; position: fixed; width: 100%; z-index: 100; }
-  #logo{ width: 5vh; height: 100%; border: 0; background-color: rgba(255, 255, 255, 0); }
-  h1{ font-size: 6vw; width: 100%; }
-  .buttons_div{ gap: 200px; margin: 20vh 0 0 0; }
-  .buttons{ width: 20vw; height: 10vw; bottom: 10%; }
-  .buttons:hover{ width: 30vw; height: 15vw; }
-  .buttons_img{ border-radius: 3vh; }
-  dialog[open], dialog{
-    padding: 51px;
-    font-size: 1.5vw;
-    border-radius: 40px;
-    top: -30%;
-    width: 50vw;
-  }
-  .close{ font-size: 1.5vw; }
-  .show{
-    border-width: thick;
-    font-size: 2vw;
-    left: 96.8%;
-    top: 93%;
-    width: 2vw;
-    height: 2vw;
-  }
-}
-
-@media all and (min-width: 2800px) and (max-width: 3700px){
-  header{ height: 5vh; position: fixed; width: 100%; z-index: 100; }
-  #logo{ width: 5vh; height: 100%; border: 0; background-color: rgba(255, 255, 255, 0); }
-  h1{ font-size: 5vw; width: 100%; }
-  .buttons_div{ gap: 200px; margin: 20vh 0 0 0; }
-  .buttons{ width: 15vw; height: 8vw; bottom: 10%; }
-  .buttons:hover{ width: 25vw; height: 13vw; }
-  .buttons_img{ border-radius: 3vh; }
-  dialog[open], dialog{
-    padding: 51px;
-    font-size: 1.5vw;
-    border-radius: 40px;
-    top: -30%;
-    width: 50vw;
-  }
-  .close{ font-size: 1.5vw; }
-  .show{
-    border-width: thick;
-    font-size: 2vw;
-    left: 96.8%;
-    top: 94%;
-    width: 2vw;
-    height: 2vw;
-  }
-}
-
-@media all and (min-width: 1920px) and (max-width: 2800px){
-  header{ height: 5vh; position: fixed; width: 100%; z-index: 100; }
-  #logo{ width: 5vh; height: 100%; border: 0; background-color: rgba(255, 255, 255, 0); }
-  h1{ font-size: 5vw; width: 100%; }
-  .buttons_div{ gap: 200px; margin: 20vh 0 0 0; }
-  .buttons{ width: 15vw; height: 8vw; bottom: 10%; }
-  .buttons:hover{ width: 25vw; height: 13vw; }
-  .buttons_img{ border-radius: 3vh; }
-  dialog[open]{ padding: 51px; font-size: 1.5vw; border-radius: 40px; top: -25%; width: 50vw; }
-  dialog{ padding: 51px; font-size: 1.5vw; border-radius: 40px; top: -30%; width: 50vw; }
-  .close{ font-size: 1.5vw; }
-  .show{
-    border-width: thick;
-    font-size: 2vw;
-    left: 96.8%;
-    top: 94%;
-    width: 2vw;
-    height: 2vw;
-  }
-}
-
-@media all and (min-width: 1600px) and (max-width: 1920px){
-  header{ height: 5vh; position: fixed; width: 100%; z-index: 100; }
-  #logo{ width: 5vh; height: 100%; border: 0; background-color: rgba(255, 255, 255, 0); }
-  h1{ font-size: 5vw; width: 100%; }
-  .buttons_div{ gap: 200px; margin: 20vh 0 0 0; }
-  .buttons{ width: 15vw; height: 8vw; bottom: 10%; }
-  .buttons:hover{ width: 25vw; height: 13vw; }
-  .buttons_img{ border-radius: 3vh; }
-  dialog[open], dialog{
-    padding: 51px;
-    font-size: 1.5vw;
-    border-radius: 40px;
-    top: -25%;
-    width: 50vw;
-  }
-  .close{ font-size: 1.5vw; }
-  .show{
-    border-width: thick;
-    font-size: 1vw;
-    left: 96.8%;
-    top: 94%;
-    width: 2vw;
-    height: 2vw;
-  }
+    position: absolute;
+    background-color: #17022e;
+    height: 2vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    bottom: 0;
+    left: 0;
 }
 
 @media all and (min-width: 768px) and (max-width: 1200px){
-  header{ height: 5vh; position: fixed; width: 100%; z-index: 100; }
-  #logo{ width: 5vh; height: 100%; border: 0; background-color: rgba(255, 255, 255, 0); }
-  h1{ font-size: clamp(36px, 6.5vw, 64px); width: 100%; }
-  .buttons_div{ gap: 100px; margin: 18vh 0 0 0; }
-  .buttons{ width: 22vw; height: 12vw; bottom: 10%; }
-  .buttons:hover{ width: 35vw; height: 17vw; }
-  .buttons_img{ border-radius: 3vh; }
-  dialog[open], dialog{
-    padding: 51px;
-    font-size: 1.5vw;
-    border-radius: 40px;
-    top: -25%;
-    width: 50vw;
-  }
-  .close{ font-size: 1.5vw; }
-  .show{
-    font-size: 2vw;
-    left: 96.9%;
-    top: 95%;
-    width: 2vw;
-    height: 2vw;
-  }
-  .toggle-switch{ top: 95%; }
+    h1{ font-size: clamp(36px, 6.5vw, 64px); }
+    .buttons_div{ gap: 100px; margin: 18vh 0 0 0; }
+    .buttons{ width: 22vw; height: 12vw; }
+    .buttons:hover{ width: 35vw; height: 17vw; }
+    .buttons_img{ border-radius: 3vh; }
+    dialog[open], dialog{
+        padding: 51px;
+        font-size: 1.5vw;
+        border-radius: 40px;
+        top: -25%;
+        width: 50vw;
+    }
+    .close{ font-size: 1.5vw; }
+    .show{
+        font-size: 2vw;
+        left: 96.9%;
+        top: 95%;
+        width: 2vw;
+        height: 2vw;
+    }
 }
 
 @media all and (min-width: 320px) and (max-width: 765px){
-  header{ height: 5vh; position: fixed; width: 100%; z-index: 100; }
-  #logo{ width: 5vh; height: 100%; border: 0; background-color: rgba(255, 255, 255, 0); }
+    header{ height: 6vh; min-height: 44px; }
+    #logo{ height: 32px; }
 
-  h1{
-    font-size: clamp(26px, 8vw, 44px);
-    line-height: 1.15;
-    padding: 0 12px;
-  }
+    h1{
+        font-size: clamp(26px, 8vw, 44px);
+        line-height: 1.15;
+        padding: 0 12px;
+    }
 
-  .buttons_div{
-    gap: 24px;
-    margin: 4vh 0 0 0;
-    align-items: center;
-    align-content: flex-start;
-    flex-wrap: nowrap;
-    flex-direction: column;
-  }
+    .buttons_div{
+        gap: 24px;
+        margin: 4vh 0 0 0;
+        flex-direction: column;
+        align-items: center;
+    }
 
-  .buttons{
-    width: min(62vw, 240px);
-    aspect-ratio: 2 / 1;
-    height: auto;
-    bottom: 10%;
-  }
+    .buttons{
+        width: min(62vw, 240px);
+        aspect-ratio: 2 / 1;
+        height: auto;
+    }
 
-  .buttons:hover,
-  .buttons:active{
-    width: min(62vw, 240px);
-    height: auto;
-    transform: scale(1.04);
-  }
+    .buttons:hover,
+    .buttons:active{
+        width: min(62vw, 240px);
+        height: auto;
+        transform: scale(1.04);
+    }
 
-  .buttons_img{ border-radius: 3vh; }
+    .buttons_img{ border-radius: 3vh; }
 
-  dialog[open], dialog{
-    gap: 16px;
-    display: flex;
-    width: min(88vw, 440px);
-    max-height: 80vh;
-    overflow-y: auto;
-    padding: 24px;
-    font-size: 16px;
-    border-radius: 24px;
-    top: -25%;
-  }
+    dialog[open], dialog{
+        gap: 16px;
+        width: min(88vw, 440px);
+        max-height: 80vh;
+        overflow-y: auto;
+        padding: 24px;
+        font-size: 16px;
+        border-radius: 24px;
+        top: -25%;
+    }
 
-  .close{ font-size: 16px; }
+    .close{ font-size: 16px; }
 
-  .show{
-    left: auto;
-    right: 3%;
-    top: 90%;
-    width: 44px;
-    height: 44px;
-    font-size: 18px;
-  }
+    .show{
+        left: auto;
+        right: 3%;
+        top: 90%;
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
 
-  .toggle-switch{
-    left: 3%;
-    top: 90.5%;
-    position: fixed;
-    display: inline-block;
-    width: 50px;
-    height: 24px;
-  }
+    .toggle-switch{
+        left: 3%;
+        top: 90.5%;
+        width: 50px;
+        height: 24px;
+    }
 
-  .slider{
-    position: absolute;
-    cursor: pointer;
-    border-radius: 24px;
-  }
+    .slider::before{
+        height: 20px;
+        width: 20px;
+        left: 4px;
+        bottom: 2px;
+    }
 
-  .slider::before{
-    content: "";
-    position: absolute;
-    height: 20px;
-    width: 20px;
-    left: 4px;
-    bottom: 2px;
-    border-radius: 50%;
-    transition: transform 0.3s;
-  }
-
-  .toggle-switch input:checked + .slider::before{
-    transform: translateX(26px);
-  }
+    .toggle-switch input:checked + .slider::before{
+        transform: translateX(26px);
+    }
 }
