@@ -69,20 +69,14 @@ header{
     
 }
 
-h1{
-  color: gainsboro;
-  display: flex;
-  /* left: 0; */
-  /* line-height: 200px; */
-  /* margin-top: -100px; */
-  position: relative;
-  text-align: center;
-  /* top: 15%; */
-  font-size: 32px;
-  width: 100%;
-  flex-direction: row;
-  justify-content: center;
-  flex-wrap: nowrap;
+h1 {
+    font-size: clamp(1.4rem, 7vw, 3rem); /* плавный размер: от 22px до 48px */
+    line-height: 1.15;
+    text-wrap: balance;                  /* красиво распределяет строки */
+    overflow-wrap: break-word;           /* разрешает перенос длинных слов */
+    word-break: break-word;
+    hyphens: auto;
+    padding: 0 10px;                     /* небольшие отступы от краёв */
 }
 
 #background{
